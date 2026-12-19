@@ -26,6 +26,17 @@ npm run build    # 輸出到 dist/
 - **暫停販售**：把商品的 `available` 改成 `false`，價格會顯示「已售完」。
 - **印章**：`sealText` 建議 2 或 4 個字，4 個字會排成傳統由右而左的 2×2 印章。
 
+## SEO 與預渲染
+
+`npm run build` 使用 `vite-ssg` 在建置時把頁面輸出成完整 HTML，搜尋引擎與社群分享不需執行 JavaScript 就能讀到內容，並自動產生 `dist/robots.txt`、`dist/sitemap.xml`。
+
+SEO 設定集中在 `src/content/site.json` 的 `seo` 欄位：
+
+- `siteUrl`：正式網址，**綁定自訂網域後務必改成新網址**（影響 canonical、og:url、sitemap）。
+- `title`、`description`：搜尋結果顯示的標題與描述。
+- `ogImage`：分享預覽圖，需自行放入 `public/images/og.jpg`（建議 1200x630）。
+- `business`：結構化資料（JSON-LD）。有實體店面時請填 `address`，在地搜尋才會有效；電話與 LINE、Instagram 連結會自動取自 `contact`。
+
 ## 部署到 Cloudflare Pages
 
 1. 推上 GitHub：

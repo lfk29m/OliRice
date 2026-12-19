@@ -84,5 +84,22 @@
   "footer": {
     "copyright": "© 2026 巷口灶腳",
     "note": "本網站僅供商品介紹，訂單以 Google 表單與匯款確認為準。"
+  },
+  "seo": {
+    "siteUrl": "https://olirice.lfk29m.workers.dev",
+    "title": "巷口灶腳｜手工油飯・古早味滷味",
+    "description": "每日現炊手工油飯與慢火滷味，線上預訂、超商冷凍寄送。",
+    "ogImage": "/images/og.jpg",
+    "business": {
+      "type": "FoodEstablishment",
+      "servesCuisine": "台灣料理",
+      "areaServed": "台灣",
+      "priceRange": "$$",
+      "address": {
+        "addressRegion": "",
+        "addressLocality": "",
+        "streetAddress": ""
+      }
+    }
   }
 }
