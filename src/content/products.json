@@ -1,0 +1,115 @@
+{
+  "categories": [
+    {
+      "id": "oilrice",
+      "name": "油飯",
+      "description": "長糯米、黑麻油、紅蔥頭，每盒約四人份。"
+    },
+    {
+      "id": "luwei",
+      "name": "滷味",
+      "description": "老滷汁慢火續滷，真空分裝，退冰即可食用或加熱。"
+    }
+  ],
+  "items": [
+    {
+      "id": "oilrice-classic",
+      "category": "oilrice",
+      "name": "招牌麻油油飯",
+      "spec": "600g",
+      "price": 180,
+      "description": "香菇、蝦米、豬肉絲、紅蔥頭，最經典的一味。",
+      "badge": "招牌",
+      "image": "/images/products/oilrice-classic.jpg",
+      "available": true
+    },
+    {
+      "id": "oilrice-chestnut",
+      "category": "oilrice",
+      "name": "栗子香菇油飯",
+      "spec": "600g",
+      "price": 220,
+      "description": "整顆栗子與厚片香菇，口感比招牌更豐富。",
+      "badge": "",
+      "image": "/images/products/oilrice-chestnut.jpg",
+      "available": true
+    },
+    {
+      "id": "oilrice-sakura-shrimp",
+      "category": "oilrice",
+      "name": "櫻花蝦油飯",
+      "spec": "600g",
+      "price": 250,
+      "description": "東港櫻花蝦乾炒入味，海味鮮香。",
+      "badge": "",
+      "image": "/images/products/oilrice-sakura-shrimp.jpg",
+      "available": true
+    },
+    {
+      "id": "oilrice-mini",
+      "category": "oilrice",
+      "name": "小份油飯",
+      "spec": "300g × 2 盒",
+      "price": 200,
+      "description": "招牌口味分裝兩小盒，一個人吃剛剛好。",
+      "badge": "",
+      "image": "/images/products/oilrice-mini.jpg",
+      "available": false
+    },
+    {
+      "id": "luwei-pork-knuckle",
+      "category": "luwei",
+      "name": "滷豬腳",
+      "spec": "一斤",
+      "price": 380,
+      "description": "前腿切塊，滷到筷子一夾就開，膠質滿滿。",
+      "badge": "招牌",
+      "image": "/images/products/luwei-pork-knuckle.jpg",
+      "available": true
+    },
+    {
+      "id": "luwei-intestine",
+      "category": "luwei",
+      "name": "滷大腸",
+      "spec": "半斤",
+      "price": 200,
+      "description": "反覆清洗去腥，Q 彈不油膩。",
+      "badge": "",
+      "image": "/images/products/luwei-intestine.jpg",
+      "available": true
+    },
+    {
+      "id": "luwei-chicken-feet",
+      "category": "luwei",
+      "name": "滷雞腳",
+      "spec": "十隻",
+      "price": 160,
+      "description": "去爪尖，滷到軟嫩脫骨，冰過更好吃。",
+      "badge": "",
+      "image": "/images/products/luwei-chicken-feet.jpg",
+      "available": true
+    },
+    {
+      "id": "luwei-combo",
+      "category": "luwei",
+      "name": "豆干海帶綜合",
+      "spec": "一盒",
+      "price": 150,
+      "description": "大豆干、海帶、百頁豆腐，配飯配酒都適合。",
+      "badge": "",
+      "image": "/images/products/luwei-combo.jpg",
+      "available": true
+    },
+    {
+      "id": "luwei-egg",
+      "category": "luwei",
+      "name": "滷蛋",
+      "spec": "五顆",
+      "price": 75,
+      "description": "溏心不破，滷汁吃進蛋黃。",
+      "badge": "",
+      "image": "/images/products/luwei-egg.jpg",
+      "available": true
+    }
+  ]
+}

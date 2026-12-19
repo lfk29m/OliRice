@@ -1,0 +1,88 @@
+{
+  "shopName": "巷口灶腳",
+  "sealText": "巷口灶腳",
+  "orderFormUrl": "https://forms.gle/REPLACE_WITH_YOUR_FORM",
+  "orderButtonLabel": "填寫預訂表單",
+  "nav": [
+    {
+      "label": "菜單",
+      "target": "menu"
+    },
+    {
+      "label": "怎麼訂",
+      "target": "how-to-order"
+    },
+    {
+      "label": "匯款資訊",
+      "target": "payment"
+    }
+  ],
+  "hero": {
+    "titleLines": [
+      "手炒油飯",
+      "慢火滷味"
+    ],
+    "lead": "阿嬤傳下來的灶腳味道。",
+    "description": "長糯米前一晚浸泡，隔天用黑麻油爆香紅蔥、香菇、蝦米拌炒蒸熟；滷味用老滷汁每天慢火續滷。小量手作，預訂後冷凍寄到你家附近的超商。",
+    "image": "/images/hero.jpg",
+    "imageAlt": "剛蒸好的麻油油飯"
+  },
+  "about": {
+    "heading": "我們只做兩樣東西",
+    "paragraphs": [
+      "巷口灶腳從菜市場旁的小攤開始，二十多年來只賣油飯和滷味。沒有中央廚房，每一鍋都是自己炒、自己蒸、自己滷。",
+      "現在改成接單製作，做多少賣多少，確保你收到的每一份都是當週現做。"
+    ],
+    "points": [
+      {
+        "title": "當週現做",
+        "text": "收單後才開始備料，出貨前一天製作、急速冷凍。"
+      },
+      {
+        "title": "不加防腐劑",
+        "text": "冷凍保存三十天，退冰加熱就是剛起鍋的味道。"
+      },
+      {
+        "title": "老滷汁續滷",
+        "text": "滷汁每天過濾補料，八角、甘草、冰糖照老配方。"
+      }
+    ]
+  },
+  "menu": {
+    "heading": "菜單",
+    "intro": "價格皆含包裝，不含運費。標示「已售完」的品項本週暫停接單。",
+    "soldOutLabel": "已售完"
+  },
+  "orderSteps": {
+    "heading": "怎麼訂",
+    "intro": "網站只負責介紹商品，預訂與付款請依照下面四個步驟。"
+  },
+  "mobileBar": {
+    "text": "看好了嗎？",
+    "buttonLabel": "立即預訂"
+  },
+  "contact": {
+    "heading": "有問題找我們",
+    "items": [
+      {
+        "label": "LINE",
+        "value": "@hangkou",
+        "url": "https://line.me/R/ti/p/@hangkou"
+      },
+      {
+        "label": "Instagram",
+        "value": "@hangkou.kitchen",
+        "url": "https://instagram.com/hangkou.kitchen"
+      },
+      {
+        "label": "電話",
+        "value": "0912-345-678",
+        "url": "tel:0912345678"
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "© 2026 巷口灶腳",
+    "note": "本網站僅供商品介紹，訂單以 Google 表單與匯款確認為準。"
+  }
+}
